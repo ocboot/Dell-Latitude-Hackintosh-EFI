@@ -1,0 +1,99 @@
+{
+  "repo": "Dell-Latitude-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Dell Latitude",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Latitude (11 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "dell",
+    "latitude"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/3390 2-in-1",
+      "slug": "dell-latitude-3390-2-in-1-efi",
+      "title_en": "Dell Latitude 3390 2-in-1",
+      "folder": "Dell-Latitude-3390-2-in-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/3410 3510",
+      "slug": "dell-latitude-3410-3510-efi",
+      "title_en": "Dell Latitude 3410 3510",
+      "folder": "Dell-Latitude-3410-3510",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/5285 5290 2-in-1",
+      "slug": "dell-latitude-5285-5290-2-in-1-efi",
+      "title_en": "Dell Latitude 5285 5290 2-in-1",
+      "folder": "Dell-Latitude-5285-5290-2-in-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7200 2-in-1",
+      "slug": "dell-latitude-7200-2-in-1-efi",
+      "title_en": "Dell Latitude 7200 2-in-1",
+      "folder": "Dell-Latitude-7200-2-in-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7214 7414 5414",
+      "slug": "dell-latitude-7214-7414-5414-efi",
+      "title_en": "Dell Latitude 7214 7414 5414",
+      "folder": "Dell-Latitude-7214-7414-5414",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7280 7380 7480",
+      "slug": "dell-latitude-7280-7380-7480-efi",
+      "title_en": "Dell Latitude 7280 7380 7480",
+      "folder": "Dell-Latitude-7280-7380-7480",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7290 7390 7490 5289 7389",
+      "slug": "dell-latitude-7290-7390-7490-5289-7389-efi",
+      "title_en": "Dell Latitude 7290 7390 7490 5289 7389",
+      "folder": "Dell-Latitude-7290-7390-7490-5289-7389",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7300 7400 5300",
+      "slug": "dell-latitude-7300-7400-5300-efi",
+      "title_en": "Dell Latitude 7300 7400 5300",
+      "folder": "Dell-Latitude-7300-7400-5300",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7370",
+      "slug": "dell-latitude-7370-efi",
+      "title_en": "Dell Latitude 7370",
+      "folder": "Dell-Latitude-7370",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/7470 E7270 E7470",
+      "slug": "dell-latitude-7470-e7270-e7470-efi",
+      "title_en": "Dell Latitude 7470 E7270 E7470",
+      "folder": "Dell-Latitude-7470-E7270-E7470",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Latitude/9410 - 9410 2-in-1",
+      "slug": "dell-latitude-9410-2-in-1-efi",
+      "title_en": "Dell Latitude 9410 - 9410 2-in-1",
+      "folder": "Dell-Latitude-9410-9410-2-in-1",
+      "version": "1.0.8"
+    }
+  ]
+}
