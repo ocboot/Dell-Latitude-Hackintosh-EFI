@@ -17,17 +17,17 @@
 
 ## Supported Models
 
-- **Dell Latitude 3390 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-3390-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-3390-2-in-1-efi/)
-- **Dell Latitude 3410 3510** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-3410-3510-EFI.7z) · [Details](https://ocboot.com/dell-latitude-3410-3510-efi/)
-- **Dell Latitude 5285 5290 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-5285-5290-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-5285-5290-2-in-1-efi/)
-- **Dell Latitude 7200 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7200-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7200-2-in-1-efi/)
-- **Dell Latitude 7214 7414 5414** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7214-7414-5414-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7214-7414-5414-efi/)
-- **Dell Latitude 7280 7380 7480** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7280-7380-7480-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7280-7380-7480-efi/)
-- **Dell Latitude 7290 7390 7490 5289 7389** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7290-7390-7490-5289-7389-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7290-7390-7490-5289-7389-efi/)
-- **Dell Latitude 7300 7400 5300** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7300-7400-5300-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7300-7400-5300-efi/)
-- **Dell Latitude 7370** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7370-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7370-efi/)
-- **Dell Latitude 7470 E7270 E7470** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7470-E7270-E7470-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7470-e7270-e7470-efi/)
-- **Dell Latitude 9410 - 9410 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-9410-9410-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-9410-2-in-1-efi/)
+- **Dell Latitude 3390 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-3390-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-3390-2-in-1-hackintosh-efi/)
+- **Dell Latitude 3410 3510** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-3410-3510-EFI.7z) · [Details](https://ocboot.com/dell-latitude-3410-3510-hackintosh-efi/)
+- **Dell Latitude 5285 5290 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-5285-5290-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-5285-5290-2-in-1-hackintosh-efi/)
+- **Dell Latitude 7200 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7200-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7200-2-in-1-hackintosh-efi/)
+- **Dell Latitude 7214 7414 5414** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7214-7414-5414-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7214-7414-5414-hackintosh-efi/)
+- **Dell Latitude 7280 7380 7480** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7280-7380-7480-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7280-7380-7480-hackintosh-efi/)
+- **Dell Latitude 7290 7390 7490 5289 7389** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7290-7390-7490-5289-7389-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7290-7390-7490-5289-7389-hackintosh-efi/)
+- **Dell Latitude 7300 7400 5300** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7300-7400-5300-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7300-7400-5300-hackintosh-efi/)
+- **Dell Latitude 7370** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7370-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7370-hackintosh-efi/)
+- **Dell Latitude 7470 E7270 E7470** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-7470-E7270-E7470-EFI.7z) · [Details](https://ocboot.com/dell-latitude-7470-e7270-e7470-hackintosh-efi/)
+- **Dell Latitude 9410 - 9410 2-in-1** — [EFI Download](https://github.com/ocboot/Dell-Latitude-Hackintosh-EFI/releases/download/latest/Dell-Latitude-9410-9410-2-in-1-EFI.7z) · [Details](https://ocboot.com/dell-latitude-9410-2-in-1-hackintosh-efi/)
 
 ## Installation Guide
 
