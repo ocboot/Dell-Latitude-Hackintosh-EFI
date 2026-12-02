@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Dell Latitude",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Latitude (11 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Dell Latitude Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
